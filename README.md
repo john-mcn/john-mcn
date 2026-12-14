@@ -1,5 +1,5 @@
 <div align="center">
- <img class="image" src="https://github.com/john-mcn/john-mcn/blob/main/header.svg" alt="John McNally">
+ <img class="image" src="https://raw.githubusercontent.com/john-mcn/john-mcn/c91ff1d1f4076c8afacae24acdb353b35c1ea8b9/header.svg" alt="John McNally">
 </div>
 
 I'm John McNally, a software developer currently studying MEng Software Engineering and shipping real projects during my free time.
